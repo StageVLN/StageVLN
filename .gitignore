@@ -1,0 +1,13 @@
+# data, weights and outputs
+/data
+/checkpoints
+/results
+/habitat-sim/
+/habitat-lab/
+*.mp4
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+*.egg-info/
